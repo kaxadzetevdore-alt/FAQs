@@ -1,0 +1,49 @@
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 90vh;
+    background-color: hsl(275, 100%, 97%);
+    margin: 0;
+}
+/*-----------------------------------BACKGROUND-----------------------------------------------*/
+#img{
+    margin-bottom: 400px;
+    width: 10000vh;
+    position: relative;
+    align-items: flex-end;
+}
+/*------------------------------------------MAIN DIV--------------------------------------------*/
+.container{
+    margin-top: 100px;
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    background-color: white;
+    border-radius: 20px;
+    padding: 20px 30px;
+}
+/*---------------------------------------HEAD-----------------------------------------------*/
+.head{
+    display: flex;
+    gap: 20px;
+}
+.head h1{
+    font-size: 45px;
+    color: hsl(292, 42%, 14%);
+}
+/*----------------------------------------TX--------------------------------------------------*/
+.hh{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    user-select: none;
+}
+h4{
+    color: hsl(292, 42%, 14%);
+}
+h4:hover{
+    cursor: pointer;
+    color: hsl(292, 16%, 49%);
+    transition: 0.5s;
+}
